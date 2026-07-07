@@ -142,3 +142,12 @@ Replace `data/feedback_data.csv` with your own feedback, keeping these columns:
 | `FeedbackText` | text | The customer's feedback/review text |
 
 The app will automatically recompute all KPIs, trends, and sentiment scores from your data — no code changes needed.
+
+## Proof of Execution
+<img width="1387" height="711" alt="Screenshot 2026-07-07 144106" src="https://github.com/user-attachments/assets/4c96e2a4-b960-40f4-a115-f962a0fa8511" />
+<img width="1437" height="687" alt="Screenshot 2026-07-07 143854" src="https://github.com/user-attachments/assets/e0e09c8f-0299-4aed-913d-c9f257a5da3d" />
+<img width="1502" height="978" alt="Screenshot 2026-07-07 143845" src="https://github.com/user-attachments/assets/248499e1-fe1f-4cd0-b942-81d0493c94c8" />
+<img width="368" height="927" alt="Screenshot 2026-07-07 143823" src="https://github.com/user-attachments/assets/c80b1a2a-be52-46fb-aab7-72b55b1f37c0" />
+<img width="1455" height="825" alt="Screenshot 2026-07-07 144125" src="https://github.com/user-attachments/assets/b12a6e48-19cb-4f0a-b402-911e3f91c8e7" />
+<img width="1426" height="695" alt="Screenshot 2026-07-07 144115" src="https://github.com/user-attachments/assets/bce3f61b-5ef3-4286-b954-bcb258821545" />
+
