@@ -2,6 +2,11 @@
 
 An interactive Business KPI Dashboard built with **Streamlit**, **Plotly**, and **TextBlob**.
 
+## 🌐 Live Demo
+
+**Try the live application here:**  
+https://business-kpi-dashboard-fqstgf9ahsbzpev57uzkgc.streamlit.app/
+
 ## Features
 
 - 💰 **Revenue KPI** — total revenue with period-over-period % change
